@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Web.Cassino</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+
+  <body class="main">
+    <div class="navbar">
+      <div class="logo">CA$HINO</div>
+
+      <div class="menu">
+        <ul>
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="services.html">SERVICE</a></li>
+          <li><a href="news.html">NEWS</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+      </div>
+
+      <div class="search">
+        <input
+          class="srch"
+          type="search"
+          id="searchInput"
+          placeholder="Type to text"
+          onkeypress="if (event.key === 'Enter') searchService();"
+        />
+        <button class="btn" onclick="searchService()">Search</button>
+      </div>
+    </div>
+
+    <div class="content">
+      <h1>
+        CA$H <br />
+        <span>AND</span> <br />
+        MONEY
+      </h1>
+
+      <p class="par">
+        Welcome to the best casino in Brazil, where you won’t make any money but
+        will enjoy top-tier entertainment. If you’re looking for a source of
+        income, this is not the right place — here, you lose money and have fun
+      </p>
+
+      <button class="cn">FOLLOW US</button>
+
+      <div class="form">
+        <h2>Login Here</h2>
+
+        <input type="email" placeholder="Enter Email Here" />
+        <input type="password" placeholder="Enter Password Here" />
+
+        <button class="btn" onclick="goServices()">Login</button>
+
+        <p class="link">
+          Don't have an account?
+          <a href="#">Sign up here</a>
+        </p>
+
+        <p class="liw">Log in with</p>
+
+        <div class="icons">
+          <i id="facebook" class="fab fa-facebook"></i>
+          <i id="twitter" class="fab fa-twitter"></i>
+          <i id="google" class="fab fa-google"></i>
+          <i id="instagram" class="fab fa-instagram"></i>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // 🔍 PESQUISA FUNCIONANDO
+      function searchService() {
+        let value = document
+          .getElementById("searchInput")
+          .value.toLowerCase()
+          .trim();
+
+        if (value.includes("poker")) {
+          window.location.href = "services.html#poker";
+        } else if (value.includes("roulette")) {
+          window.location.href = "services.html#roulette";
+        } else if (value.includes("slot")) {
+          window.location.href = "services.html#slot";
+        } else {
+          alert("Service not found");
+        }
+      }
+
+      function goServices() {
+        window.location.href = "services.html";
+      }
+
+      document.getElementById("facebook").onclick = () =>
+        window.open("https://www.facebook.com", "_blank");
+
+      document.getElementById("twitter").onclick = () =>
+        window.open("https://www.twitter.com", "_blank");
+
+      document.getElementById("google").onclick = () =>
+        window.open("https://www.google.com", "_blank");
+
+      document.getElementById("instagram").onclick = () =>
+        window.open("https://www.instagram.com/cashino669/", "_blank");
+    </script>
+  </body>
+</html>

@@ -1,0 +1,390 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* FUNDO */
+
+/*------- HOME-------- */
+.main {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url(images/1.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+/* -------ABOUT------ */
+.about-bg {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(images/about.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+/* NAVBAR */
+
+.navbar{
+    width: 1200px;
+    height: 80px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* LOGO */
+
+.logo{
+    color: #ff7200;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* MENU */
+
+.menu ul{
+    display: flex;
+    gap: 40px;
+}
+
+.menu ul li{
+    list-style: none;
+}
+
+.menu ul li a{
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu ul li a:hover{
+    color: #ff7200;
+}
+
+/* SEARCH */
+
+.search{
+    display: flex;
+}
+
+.srch{
+    width: 200px;
+    height: 40px;
+    background: transparent;
+    border: 1px solid #ff7200;
+    color: #fff;
+    padding: 10px;
+    border-right: none;
+}
+
+.btn{
+    width: 100px;
+    height: 40px;
+    background: #ff7200;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    background: #fff;
+    color: #ff7200;
+}
+
+/* CONTENT */
+
+.content{
+    width: 1200px;
+    margin: auto;
+    margin-top: 150px;
+    color: #fff;
+}
+
+/* TÍTULO */
+
+.content h1{
+    font-size: 60px;
+    line-height: 1.2;
+}
+
+/* DESTAQUE */
+
+.content h1 span{
+    color: #ff7200;
+}
+
+/* TEXTO */
+
+.par{
+    margin-top: 20px;
+    width: 600px;
+    line-height: 28px;
+}
+
+/* BOTÃO */
+
+.cn{
+    margin-top: 25px;
+    width: 160px;
+    height: 45px;
+    background: #ff7200;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.cn:hover{
+    background: #fff;
+    color: #ff7200;
+}
+
+.form{
+    width: 300px;
+    height: 420px;
+    background: rgba(0,0,0,0.7);
+    position: absolute;
+    top: 120px;
+    right: 100px;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.form h2{
+    text-align: center;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.form input{
+    width: 100%;
+    height: 40px;
+    margin-top: 15px;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #ff7200;
+    color: #fff;
+    outline: none;
+}
+
+.form .btn{
+    width: 100%;
+    height: 40px;
+    background: #ff7200;
+    border: none;
+    margin-top: 25px;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.form .btn:hover{
+    background: #fff;
+    color: #ff7200;
+}
+
+.form .link{
+    margin-top: 15px;
+    text-align: center;
+    color: #fff;
+}
+
+.form .link a{
+    color: #ff7200;
+}
+
+.form .liw{
+    margin-top: 15px;
+    text-align: center;
+    color: #fff;
+}
+
+.icons a{
+    color: #fff;
+    text-decoration: none;
+}
+
+.icons i {
+    color: #fff;
+    margin: 0 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.icons i:hover {
+    color: #ff7200;
+    transform: scale(1.2);
+}
+ /* ----SERVICES------ */
+
+.services-bg{
+    width: 100%;
+    min-height: 100vh;
+    background: 
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+        url(images/1.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+/* CONTAINER DOS SERVIÇOS */
+
+.cards{
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+    justify-content: center;
+}
+
+/* BLOCO INDIVIDUAL */
+
+.card{
+    width: 250px;
+    background: rgba(0,0,0,0.7);
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+/* EFEITO SIMPLES */
+
+.card:hover{
+    transform: scale(1.05);
+}
+
+/* IMAGEM */
+
+.card img{
+    width: 100%;
+    height: 180px; 
+    object-fit: cover; 
+    border-radius: 10px;
+}
+
+/* TÍTULO */
+
+.card h2{
+    color: #ff7200;
+    margin-top: 10px;
+}
+
+/* TEXTO */
+
+.card p{
+    color: #fff;
+    font-size: 14px;
+    margin-top: 10px;
+}
+/* ------- GRID EM COLUNAS-------- */
+
+.news-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+/* CARD */
+
+.news-card{
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+/* IMAGEM */
+
+.news-card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+/* OVERLAY */
+
+.overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    color: #ff7200;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 18px;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+/* HOVER */
+
+.news-card:hover img{
+    transform: scale(1.1);
+}
+
+.news-card:hover .overlay{
+    opacity: 1;
+}
+
+/* TÍTULO */
+
+.news-card h3{
+    position: absolute;
+    bottom: 10px;
+    left: 15px;
+    color: #fff;
+    font-size: 16px;
+}
+
+/* FUNDO CONTACT */
+
+.contact-bg{
+    width: 100%;
+    min-height: 100vh;
+    background: 
+        linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+        url("images/contate\ us\ cassino.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+/* BOX */
+
+.contact-box{
+    margin-top: 30px;
+    background: rgba(0,0,0,0.7); /* <-- CORRIGIDO */
+    padding: 30px;
+    width: 500px;
+    border-radius: 10px;
+}
+
+/* BOTÃO INSTAGRAM */
+
+.insta-btn{
+    margin-top: 20px;
+    width: 100%;
+    height: 45px;
+    background: #ff7200;
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.insta-btn:hover{
+    background: #fff;
+    color: #ff7200;
+}
